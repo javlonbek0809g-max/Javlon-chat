@@ -1,0 +1,6 @@
+javlon_chat.db
+__pycache__/
+*.pyc
+.env
+app2.txt
+app3.txt
